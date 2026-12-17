@@ -56,7 +56,7 @@ prettier_version := "3.9.5"
 ruff_version := "0.15.21"
 
 # renovate: datasource=github-releases depName=astral-sh/ty
-ty_version := "0.0.59"
+ty_version := "1.5.0"
 
 # renovate: datasource=github-releases depName=hadolint/hadolint
 hadolint_version := "2.14.0"
